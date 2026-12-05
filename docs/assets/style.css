@@ -67,7 +67,7 @@ a:hover, a[aria-current] { color: var(--accent); }
 .funding h3 { margin: 0; font-size: 1.25rem; }
 .funding p { margin-top: .5rem; font-size: 1rem; }
 .funding a { text-decoration: underline; text-underline-offset: .18em; }
-.funding img { display: block; width: 14rem; max-width: 100%; height: auto; margin-top: 1rem; }
+.funding img { display: block; box-sizing: border-box; padding: .65rem .85rem; background: white; width: 20rem; max-width: 100%; height: auto; margin-top: 1rem; }
 
 .team-profile { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: clamp(1.25rem, 3vw, 3rem); margin-top: 2rem; }
 .team-portrait { width: clamp(6rem, 14vw, 10rem); height: auto; aspect-ratio: 1; object-fit: cover; object-position: center 5%; border-radius: 50%; }
