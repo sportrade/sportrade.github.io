@@ -39,6 +39,7 @@ a:hover, a[aria-current] { color: var(--accent); }
 .sections-nav a + a::before { content: ""; position: absolute; left: 0; top: .55rem; bottom: .55rem; border-left: 1px solid var(--rule); }
 .content { display: none; border-top: 1px solid var(--rule); padding: clamp(2rem, 5vw, 5rem) 1rem; }
 .content:target { display: block; }
+.content:focus-visible { outline: none; }
 .content h2 { font-size: clamp(2rem, 4vw, 4rem); font-weight: 600; letter-spacing: normal; }
 .content p { margin-top: 1rem; color: var(--muted); line-height: 1.6; font-size: 1.125rem; }
 .menu-toggle { background: none; border: 0; cursor: pointer; width: 44px; height: 44px; padding: 8px; }
