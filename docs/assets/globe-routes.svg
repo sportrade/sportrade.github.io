@@ -1,12 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1640" height="1640" viewBox="0 0 1640 1640">
   <style>
     @media (prefers-reduced-motion: no-preference) {
-      /* Match the first moving frame and the final frame of sportrade-intro.webp. */
-      .routes { animation: reveal 4334ms cubic-bezier(.36,0,.58,1) 833ms both; }
+      /* Match the movement and middle pause in sportrade-intro.webp. */
+      .routes { animation: reveal 4334ms linear 833ms both; }
     }
     @keyframes reveal {
       from { clip-path: circle(0px at 1189px 394px); }
-      to { clip-path: circle(1640px at 1189px 394px); }
+      43.08%, 56.16% { clip-path: circle(574px at 1189px 394px); }
+      to { clip-path: circle(1160px at 1189px 394px); }
     }
   </style>
   <defs>
